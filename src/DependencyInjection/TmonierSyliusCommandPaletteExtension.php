@@ -27,7 +27,7 @@ final class TmonierSyliusCommandPaletteExtension extends Extension implements Pr
         // this stage (e.g. a provider switched with '%env(bool:...)%'), which boolean nodes reject.
         /** @var array{rate_limit: array{enabled: bool, per_admin: int, interval: string, cache_pool: string}} $config */
         $config = $this->processConfiguration(new Configuration(), array_map(
-            static fn (array $config): array => array_intersect_key($config, ['rate_limit' => true]),
+            static fn (mixed $config): array => array_intersect_key((array) $config, ['rate_limit' => true]),
             $container->getExtensionConfig($this->getAlias()),
         ));
 
