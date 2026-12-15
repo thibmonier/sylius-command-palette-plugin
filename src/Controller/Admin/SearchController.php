@@ -66,7 +66,7 @@ final readonly class SearchController
     private function resolveRateLimitKey(Request $request): string
     {
         $user = $this->security->getUser();
-        if ($user !== null) {
+        if ($user instanceof \Symfony\Component\Security\Core\User\UserInterface) {
             return 'admin_' . $user->getUserIdentifier();
         }
 

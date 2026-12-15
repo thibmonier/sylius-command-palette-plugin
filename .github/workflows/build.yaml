@@ -103,6 +103,10 @@ jobs:
                 run: vendor/bin/ecs check
 
             -
+                name: Check Rector
+                run: vendor/bin/rector process --dry-run --no-progress-bar
+
+            -
                 name: Check JavaScript syntax
                 run: node --check Resources/public/command-palette.js
 

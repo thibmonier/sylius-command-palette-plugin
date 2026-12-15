@@ -36,7 +36,7 @@ final class RateLimitingTest extends WebTestCase
 
     public function testSearchesAreLimitedPerAdmin(): void
     {
-        $admin = $this->loginAdmin();
+        $this->loginAdmin();
 
         // The test application allows 5 requests per minute per admin.
         for ($i = 1; $i <= 5; ++$i) {
