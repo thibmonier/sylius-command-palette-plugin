@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-17
+
+### Changed
+- Internal modernisation with Rector, no behaviour change.
+
+### Fixed
+- The extension accepts the configuration typed as `mixed` (PHPStan 2.4 with `symfony/config` 8.2). Same result.
+
 ## [1.1.0] - 2026-10-21
 
 ### Changed
